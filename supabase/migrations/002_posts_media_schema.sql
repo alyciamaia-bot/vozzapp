@@ -1,0 +1,6 @@
+-- 002_posts_media_schema.sql
+-- Este arquivo está desativado. A migração atualizada de criação do bucket posts,
+-- política de storage e tabela posts está dividida em: 002_create_posts_table.sql,
+-- 003_create_posts_bucket.sql, 004_create_posts_storage_policies.sql e
+-- 005_create_posts_rls_policies.sql.
+-- Mantido apenas para histórico e para evitar duplicação de migração.

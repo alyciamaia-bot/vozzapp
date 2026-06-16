@@ -1,0 +1,8 @@
+node_modules/
+.DS_Store
+dist/
+.vscode/
+*.log
+.env
+chat-server/.env
+node_modules
